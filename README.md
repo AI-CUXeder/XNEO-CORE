@@ -1,3 +1,11 @@
+[![CI](https://github.com/AI-CUXeder/XNEO-CORE/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AI-CUXeder/XNEO-CORE/actions/workflows/ci.yml)
+[![Smoke tests](https://github.com/AI-CUXeder/XNEO-CORE/actions/workflows/smoke.yml/badge.svg?branch=feature/xneo-enhancements)](https://github.com/AI-CUXeder/XNEO-CORE/actions/workflows/smoke.yml)
+[![Docker publish](https://github.com/AI-CUXeder/XNEO-CORE/actions/workflows/docker-publish.yml/badge.svg?branch=main)](https://github.com/AI-CUXeder/XNEO-CORE/actions/workflows/docker-publish.yml)
+[![Release](https://img.shields.io/github/v/release/AI-CUXeder/XNEO-CORE)](https://github.com/AI-CUXeder/XNEO-CORE/releases)
+[![License](https://img.shields.io/github/license/AI-CUXeder/XNEO-CORE)](LICENSE)
+[![Top language](https://img.shields.io/github/languages/top/AI-CUXeder/XNEO-CORE)](https://github.com/AI-CUXeder/XNEO-CORE/search?l=)
+[![Code size](https://img.shields.io/github/languages/code-size/AI-CUXeder/XNEO-CORE)](https://github.com/AI-CUXeder/XNEO-CORE)
+
 XNEO-CORE
 =========
 Top-1 pipeline demo-ready for rapid prototyping and Copilot-driven extensions.
