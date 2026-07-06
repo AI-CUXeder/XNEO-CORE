@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+cryptography
+pynacl
+sentence-transformers
+requests
+python-dotenv
+# Optional (for production / B support):
+# transformers>=4.30
+# bitsandbytes
+# accelerate
+# oqs (pyoqs) and native liboqs

@@ -1,0 +1,13 @@
+.vscode/
+__pycache__/
+.env
+.venv/
+*.pyc
+*.log
+dist/
+build/
+*.sqlite3
+uploads/
+secrets/
+*.pem
+.xneo_sign_key
