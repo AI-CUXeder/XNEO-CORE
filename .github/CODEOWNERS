@@ -1,0 +1,5 @@
+# CODEOWNERS
+# Specify code owners for the repository. GitHub will request review from these owners when a PR touches the matching paths.
+
+# Default owner for everything
+* @AI-CUXeder
